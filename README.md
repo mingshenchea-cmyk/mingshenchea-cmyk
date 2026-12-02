@@ -30,6 +30,7 @@
 ### Data Analytics
 
 - [portfolio-tracker](https://github.com/mingshenchea-cmyk/portfolio-tracker) · A multi-currency portfolio tracker built in Google Sheets
+- [mall-tenant-mix-analysis](https://github.com/mingshenchea-cmyk/mall-tenant-mix-analysis) · A comparison of the retail tenant mix at IOI City Mall, Sunway Pyramid and Mid Valley Megamall
 </details>
 
 <details open>
