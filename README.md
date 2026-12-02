@@ -10,11 +10,25 @@
   <img src="https://www.gitskins.com/api/section/projects?username=mingshenchea-cmyk&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F251540147%3Fv%3D4" alt="mingshenchea-cmyk projects visual" />
 </p>
 
+### Computer Vision
+
 - [vehicle-detection](https://github.com/mingshenchea-cmyk/vehicle-detection) · YOLO12-powered vehicle detection that stays reliable in clear, foggy, night and rainy conditions
-- [HAndMaybe](https://github.com/mingshenchea-cmyk/HAndMaybe) · A full-stack fashion store — shop, pay, and track, with a complete admin back office
-- [TARUMT-AI-Chatbot](https://github.com/mingshenchea-cmyk/TARUMT-AI-Chatbot) · A RAG chatbot that answers questions about TARUMT
-- [BARD-Vehicle-Detection](https://github.com/mingshenchea-cmyk/BARD-Vehicle-Detection) · Dataset designed for training and evaluating YOLO-based vehicle detection models in diverse conditions, including adverse weather
 - [Pose-ReID](https://github.com/mingshenchea-cmyk/Pose-ReID) · Tracking-assisted person re-identification across camera feeds using shoulder-normalized body proportions and shirt colour
+
+### Generative AI
+
+- [TARUMT-AI-Chatbot](https://github.com/mingshenchea-cmyk/TARUMT-AI-Chatbot) · A RAG chatbot that answers questions about TARUMT
+
+### Data Engineering
+
+- [BARD-Vehicle-Detection](https://github.com/mingshenchea-cmyk/BARD-Vehicle-Detection) · Dataset designed for training and evaluating YOLO-based vehicle detection models in diverse conditions, including adverse weather
+
+### Software Engineering
+
+- [HAndMaybe](https://github.com/mingshenchea-cmyk/HAndMaybe) · A full-stack fashion store — shop, pay, and track, with a complete admin back office
+
+### Data Analytics
+
 - [portfolio-tracker](https://github.com/mingshenchea-cmyk/portfolio-tracker) · A multi-currency portfolio tracker built in Google Sheets
 </details>
 
