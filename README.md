@@ -10,25 +10,25 @@
   <img src="https://www.gitskins.com/api/section/projects?username=mingshenchea-cmyk&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F251540147%3Fv%3D4" alt="mingshenchea-cmyk projects visual" />
 </p>
 
-### Computer Vision
+### 📷 Computer Vision
 
 - [vehicle-detection](https://github.com/mingshenchea-cmyk/vehicle-detection) · YOLO12-powered vehicle detection that stays reliable in clear, foggy, night and rainy conditions
 - [Pose-ReID](https://github.com/mingshenchea-cmyk/Pose-ReID) · Tracking-assisted person re-identification across camera feeds using shoulder-normalized body proportions and shirt colour
 
-### AI Applications
+### 🧠 AI Applications
 
 - [TARUMT-AI-Chatbot](https://github.com/mingshenchea-cmyk/TARUMT-AI-Chatbot) · A RAG chatbot that answers questions about TARUMT
 - [catalog-research-agent](https://github.com/mingshenchea-cmyk/catalog-research-agent) · An agent that turns messy product descriptions into a resolved catalog product and a shortlist
 
-### Data Engineering
+### 🗄️ Data Engineering
 
 - [BARD-Vehicle-Detection](https://github.com/mingshenchea-cmyk/BARD-Vehicle-Detection) · Dataset designed for training and evaluating YOLO-based vehicle detection models in diverse conditions, including adverse weather
 
-### Software Engineering
+### 💻 Software Engineering
 
 - [HAndMaybe](https://github.com/mingshenchea-cmyk/HAndMaybe) · A full-stack fashion store — shop, pay, and track, with a complete admin back office
 
-### Data Analytics
+### 📊 Data Analytics
 
 - [portfolio-tracker](https://github.com/mingshenchea-cmyk/portfolio-tracker) · A multi-currency portfolio tracker built in Google Sheets
 - [mall-tenant-mix-analysis](https://github.com/mingshenchea-cmyk/mall-tenant-mix-analysis) · A comparison of the retail tenant mix at IOI City Mall, Sunway Pyramid and Mid Valley Megamall
