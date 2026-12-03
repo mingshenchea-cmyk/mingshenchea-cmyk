@@ -15,9 +15,10 @@
 - [vehicle-detection](https://github.com/mingshenchea-cmyk/vehicle-detection) · YOLO12-powered vehicle detection that stays reliable in clear, foggy, night and rainy conditions
 - [Pose-ReID](https://github.com/mingshenchea-cmyk/Pose-ReID) · Tracking-assisted person re-identification across camera feeds using shoulder-normalized body proportions and shirt colour
 
-### Generative AI
+### AI Applications
 
 - [TARUMT-AI-Chatbot](https://github.com/mingshenchea-cmyk/TARUMT-AI-Chatbot) · A RAG chatbot that answers questions about TARUMT
+- [catalog-research-agent](https://github.com/mingshenchea-cmyk/catalog-research-agent) · An agent that turns messy product descriptions into a resolved catalog product and a shortlist
 
 ### Data Engineering
 
